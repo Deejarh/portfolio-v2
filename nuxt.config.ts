@@ -2,10 +2,7 @@
 const appDescription = "Badmus Damola Taiwo is a highly proficient software engineer with over four years of invaluable experience in the fintech/credit Industry, consistently delivering exceptional user experiences for a range of web applications"
 
 export default defineNuxtConfig({
-  runtimeConfig: {
-    public: {
-    },
-  },
+  compatibilityDate: '2025-04-15',
   app: {
      head: {
        title: "Badmus Damola Taiwo",
@@ -13,16 +10,14 @@ export default defineNuxtConfig({
       { charset: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "format-detection", content: "telephone=no" },
-      { hid: "description", name: "description", content: appDescription },
-      { hid: "og:title", property: "og:title", content: "Badmus Damola Taiwo" },
+      { name: "description", content: appDescription },
+      { property: "og:title", content: "Badmus Damola Taiwo" },
       {
-        hid: "og:description",
         property: "og:description",
         content: appDescription,
       },
-      { hid: "og:type", property: "og:type", content: "website" },
+      { property: "og:type", content: "website" },
       {
-        hid: "og:url",
         property: "og:url",
         content: "https://damola-badmus-taiwo.vercel.app/",
       },
@@ -38,7 +33,6 @@ export default defineNuxtConfig({
 },
   devtools: { enabled: true },
   css: ["~/assets/css/main.css"],
-  pages: true,
   postcss: {
     plugins: {
       tailwindcss: {},
@@ -48,8 +42,6 @@ export default defineNuxtConfig({
   devServer: {
     port: 3000, // default: 3000
     host: "0.0.0.0", // default: localhost
-  },
-  build: {
   },
   modules: [
     "@nuxt/image",
