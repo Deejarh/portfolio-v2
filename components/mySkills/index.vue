@@ -50,7 +50,7 @@ const buttons = ref([
 <template>
   <section id="skills" class="lg:mx-32 mt-14 mx-4">
     <div
-      class="dark:border-gray border-gray border-opacity-50  dark:border-opacity-20  border bg-no-repeat font-passion relative max-md:max-w-[400px] w-full pb-3 min-h-[300px] lg:min-h-[300px] bg-purple dark:bg-[#000000] dark:bg-opacity-10 bg-cover bg-[url('/images/LightCode.png')] dark:bg-[url('/images/DarkCode.png')] rounded-3xl"
+      class="dark:border-gray border-gray border-opacity-50  dark:border-opacity-20  border bg-no-repeat font-passion relative w-full pb-3 min-h-[300px] lg:min-h-[300px] bg-purple dark:bg-[#000000] dark:bg-opacity-10 bg-cover bg-[url('/images/LightCode.png')] dark:bg-[url('/images/DarkCode.png')] rounded-3xl"
     >
       <div v-if="colorMode.preference === 'light' " class="overlay rounded-3xl"></div>
       <div v-else class="overlay2 rounded-3xl"></div>

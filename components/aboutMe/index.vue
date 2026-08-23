@@ -26,12 +26,7 @@
       >
         <h1 class="lg:mb-4 header-font my-4 lg:my-0">About Me</h1>
         <p class="lg:pt-2">
-          I am a highly skilled software engineer,consistently
-          delivering exceptional user experiences with a strong emphasis on
-          <strong> performance </strong>, <strong> accessibility</strong>, and <strong>responsiveness</strong>. I have successfully
-          harnessed an impressive array of cutting-edge technologies, including
-          JavaScript,Typescript, React, VueJs, Nextjs, NodeJs, to fulfill complex functional requirements across a diverse
-          spectrum of Fintech/credit products.
+         Result-driven Frontend Software Engineer with years of experience building performant, secure and scalable web applications across fintech and large consumer platforms.
         </p>
 
         <p class="mt-4 lg:mt-4">

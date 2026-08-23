@@ -5,6 +5,24 @@ import UpArrow from "@/assets/icons/UpArrow";
 
 const projects = ref([
   {
+    title: "Quiz App",
+    imgUrl: "/images/Quizapp.png",
+    description:
+      "An AI-powered quiz game for solo play or real-time multiplayer rooms. Choose a topic, difficulty, and quiz length, then challenge yourself or compete with friends through synchronized rounds, live standings, and rematches.",
+    url: "https://quiz-app-two-topaz.vercel.app/",
+    tools: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Material UI",
+      "Tailwind CSS",
+      "OpenAI",
+      "Supabase",
+      "PostgreSQL",
+      "Realtime",
+    ],
+  },
+  {
     title: "Deejarh Bot",
     imgUrl: "/images/Bot.png",
     description:
