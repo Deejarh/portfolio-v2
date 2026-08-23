@@ -201,7 +201,7 @@ const currentYear = new Date().getFullYear();
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow"><span></span> Frontend engineer</p>
-            <h1>I build frontend systems that stay fast as products scale.</h1>
+            <h1>I build systems that stay fast as products scale.</h1>
             <p class="hero-intro">
               I’m Damola, a product-minded engineer creating dependable web
               experiences across fintech, payments, consumer platforms, and AI products.
@@ -218,22 +218,38 @@ const currentYear = new Date().getFullYear();
                 Start a conversation <span aria-hidden="true">↗</span>
               </a>
             </div>
-
-            <dl class="hero-proof" aria-label="Professional snapshot">
-              <div>
-                <dt>5+ years</dt>
-                <dd>Building production web products</dd>
-              </div>
-              <div>
-                <dt>Frontend first</dt>
-                <dd>Architecture, UX, and performance</dd>
-              </div>
-              <div>
-                <dt>Product minded</dt>
-                <dd>From ambiguity to dependable delivery</dd>
-              </div>
-            </dl>
           </div>
+
+          <figure class="hero-portrait">
+            <div class="hero-portrait-frame">
+              <nuxt-img
+                src="/images/Deejarh.png"
+                alt="Portrait of Damola Badmus Taiwo"
+                width="443"
+                height="548"
+                format="webp"
+                quality="90"
+                loading="eager"
+                fetchpriority="high"
+                sizes="260px sm:340px lg:420px"
+              />
+            </div>
+          </figure>
+
+          <dl class="hero-proof" aria-label="Professional snapshot">
+            <div>
+              <dt>5+ years</dt>
+              <dd>Building production web products</dd>
+            </div>
+            <div>
+              <dt>Frontend first</dt>
+              <dd>Architecture, UX, and performance</dd>
+            </div>
+            <div>
+              <dt>Product minded</dt>
+              <dd>From ambiguity to dependable delivery</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
