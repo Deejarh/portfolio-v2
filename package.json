@@ -1,5 +1,5 @@
 {
-  "name": "BadmusDamolaTaiwo",
+  "name": "damola-badmus-taiwo",
   "private": true,
   "type": "module",
   "scripts": {
@@ -7,6 +7,8 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
+    "test": "npm run test:i18n",
+    "test:i18n": "npm run build && node --test tests/i18n.test.mjs",
     "postinstall": "nuxt prepare"
   },
   "dependencies": {

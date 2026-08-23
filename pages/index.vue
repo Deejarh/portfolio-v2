@@ -5,6 +5,8 @@ type Theme = "light" | "dark";
 
 const { t, locale } = useI18n();
 const i18nHead = useLocaleHead({ seo: true });
+const siteUrl = "https://damola-badmus-taiwo.vercel.app";
+const fullName = "Damola Badmus Taiwo";
 
 const supportedLocales = [
   { code: "en", label: "English" },
@@ -20,6 +22,30 @@ const themeActionLabel = computed(() =>
 
 useHead(() => {
   const canonicalUrl = i18nHead.value.link?.find((link) => link.rel === "canonical")?.href;
+  const personSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": `${siteUrl}/#person`,
+    name: fullName,
+    alternateName: "Deejarh",
+    url: `${siteUrl}/`,
+    image: `${siteUrl}/images/Deejarh.png`,
+    jobTitle: t("hero.eyebrow"),
+    description: t("meta.description"),
+    sameAs: [
+      "https://github.com/Deejarh/",
+      "https://www.linkedin.com/in/badmus-damola-taiwo-643438158/",
+      "https://twitter.com/kha_deejarh",
+    ],
+  };
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${siteUrl}/#website`,
+    name: fullName,
+    alternateName: ["Damola Taiwo", "Deejarh", "damola-badmus-taiwo.vercel.app"],
+    url: `${siteUrl}/`,
+  };
 
   return {
     htmlAttrs: i18nHead.value.htmlAttrs,
@@ -37,6 +63,20 @@ useHead(() => {
         : []),
     ],
     script: [
+      ...(locale.value === "en"
+        ? [
+            {
+              key: "website-schema",
+              type: "application/ld+json",
+              innerHTML: JSON.stringify(websiteSchema),
+            },
+          ]
+        : []),
+      {
+        key: "person-schema",
+        type: "application/ld+json",
+        innerHTML: JSON.stringify(personSchema),
+      },
       {
         key: "theme-init",
         innerHTML: `(() => {

@@ -8,7 +8,9 @@ export default defineNuxtConfig({
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "format-detection", content: "telephone=no" },
       { name: "theme-color", content: "#080a0d" },
+      { name: "application-name", content: "Damola Badmus Taiwo" },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Damola Badmus Taiwo" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:image",
@@ -21,6 +23,7 @@ export default defineNuxtConfig({
     ],
     link: [
       { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
+      { rel: "sitemap", type: "application/xml", href: "/sitemap.xml" },
     ],
   },
 },
