@@ -42,6 +42,14 @@ const buttons = ref([
     name: "POSTGRESQL",
     url: "/images/PostGress.png",
   },
+  {
+    name: "DATADOG",
+    url: "/images/Datadog.svg",
+  },
+  {
+    name: "BIGQUERY",
+    url: "/images/BigQuery.svg",
+  },
 ]);
 
 
