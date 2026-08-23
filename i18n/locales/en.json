@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Badmus Damola Taiwo — Frontend Engineer",
+    "description": "Badmus Damola Taiwo is a frontend engineer building fast, scalable web products across fintech, payments, consumer platforms, and AI."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "home": "Deejarh, home",
+    "mainNav": "Main navigation",
+    "portraitAlt": "Portrait of Damola Badmus Taiwo",
+    "professionalSnapshot": "Professional snapshot",
+    "openProject": "Open {project}",
+    "exploreProject": "Explore {project}",
+    "interfacePreview": "{project} interface preview",
+    "projectTechnologies": "{project} technologies",
+    "technologySkills": "Technology skills"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "switch": "Switch to {theme} mode"
+  },
+  "language": {
+    "label": "Language",
+    "choose": "Choose language"
+  },
+  "nav": {
+    "work": "Work",
+    "expertise": "Expertise",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "header": {
+    "cta": "Let’s talk"
+  },
+  "hero": {
+    "eyebrow": "Frontend engineer",
+    "title": "I build systems that stay fast as products scale.",
+    "intro": "I’m Damola, a product-minded engineer creating dependable web experiences across fintech, payments, consumer platforms, and AI products.",
+    "primaryCta": "Explore selected work",
+    "secondaryCta": "Start a conversation",
+    "proof": {
+      "experienceTitle": "5+ years",
+      "experienceText": "Building production web products",
+      "frontendTitle": "Frontend first",
+      "frontendText": "Architecture, UX, and performance",
+      "productTitle": "Product minded",
+      "productText": "From ambiguity to dependable delivery"
+    }
+  },
+  "expertise": {
+    "eyebrow": "How I work",
+    "title": "Frontend engineering is more than shipping screens.",
+    "intro": "I connect product intent, design quality, frontend architecture, and operational insight to deliver software that teams can keep building on.",
+    "capabilities": {
+      "architecture": {
+        "title": "Frontend architecture",
+        "description": "I design maintainable frontend systems with clear boundaries, reusable patterns, and a strong path from prototype to production.",
+        "detail": "React · Vue · Next.js · Nuxt · TypeScript"
+      },
+      "performance": {
+        "title": "Performance engineering",
+        "description": "I treat speed as a product feature—reducing unnecessary JavaScript, improving rendering, and building for real devices and networks.",
+        "detail": "Core Web Vitals · Observability · Accessibility"
+      },
+      "delivery": {
+        "title": "Product delivery",
+        "description": "I turn ambiguous requirements into dependable releases by aligning design, product, APIs, analytics, and engineering around the user journey.",
+        "detail": "Fintech · Payments · AI products · Design systems"
+      }
+    }
+  },
+  "work": {
+    "eyebrow": "Selected work",
+    "title": "Products built for real people and real complexity.",
+    "intro": "A selection of AI, fintech, payment, and productivity experiences shaped through thoughtful frontend engineering.",
+    "projects": {
+      "quiz": {
+        "eyebrow": "AI product · Real-time multiplayer",
+        "description": "An AI-powered quiz platform for solo play and real-time multiplayer rooms, with synchronized rounds, authoritative scoring, reconnect support, live standings, and rematches."
+      },
+      "bot": {
+        "eyebrow": "Conversational portfolio",
+        "description": "A conversational portfolio assistant that uses OpenAI to turn my professional journey into an interactive, personal experience."
+      },
+      "omni": {
+        "eyebrow": "Fintech · Payment infrastructure",
+        "description": "A flexible payment product that helps businesses create shareable payment links with dynamic forms and gives customers a focused checkout experience."
+      },
+      "sendMoney": {
+        "eyebrow": "Fintech · Cross-border payments",
+        "description": "A cross-border transfer experience covering live exchange rates, beneficiary management, transaction flows, and reliable API integration."
+      },
+      "trello": {
+        "eyebrow": "Productivity · Interaction design",
+        "description": "A responsive task board with smooth drag-and-drop interactions for creating, organising, and prioritising work."
+      }
+    }
+  },
+  "stack": {
+    "eyebrow": "Technology",
+    "title": "A practical stack for modern product engineering.",
+    "intro": "Tools change. The principles do not: strong browser fundamentals, typed systems, accessible interfaces, reliable data flow, and visibility in production."
+  },
+  "about": {
+    "index": "DBT / ABOUT",
+    "eyebrow": "About me",
+    "title": "Calm thinking for complicated product problems.",
+    "paragraphOne": "I’m a frontend engineer who enjoys the space between product, design, and engineering. I care about the small interaction details, but I’m equally interested in the system that keeps those details consistent at scale.",
+    "paragraphTwo": "My experience spans financial products, dynamic payment flows, API-led applications, AI interfaces, and the operational tools that help teams understand what happens after release."
+  },
+  "contact": {
+    "eyebrow": "Let’s work together",
+    "title": "Have a frontend challenge that deserves thoughtful attention?",
+    "intro": "I’m always open to a thoughtful conversation about ambitious products, strong engineering teams, and the next useful thing to build.",
+    "subject": "Frontend engineering opportunity"
+  },
+  "footer": {
+    "role": "Frontend engineer",
+    "backToTop": "Back to top"
+  }
+}

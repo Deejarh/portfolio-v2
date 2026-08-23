@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Badmus Damola Taiwo — Ingénieure frontend",
+    "description": "Badmus Damola Taiwo est une ingénieure frontend qui conçoit des produits web rapides et évolutifs dans la fintech, les paiements, les plateformes grand public et l’IA."
+  },
+  "a11y": {
+    "skip": "Aller au contenu",
+    "home": "Deejarh, accueil",
+    "mainNav": "Navigation principale",
+    "portraitAlt": "Portrait de Damola Badmus Taiwo",
+    "professionalSnapshot": "Aperçu professionnel",
+    "openProject": "Ouvrir {project}",
+    "exploreProject": "Découvrir {project}",
+    "interfacePreview": "Aperçu de l’interface de {project}",
+    "projectTechnologies": "Technologies utilisées pour {project}",
+    "technologySkills": "Compétences techniques"
+  },
+  "theme": {
+    "light": "clair",
+    "dark": "sombre",
+    "switch": "Passer au mode {theme}"
+  },
+  "language": {
+    "label": "Langue",
+    "choose": "Choisir la langue"
+  },
+  "nav": {
+    "work": "Projets",
+    "expertise": "Expertise",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "header": {
+    "cta": "Échangeons"
+  },
+  "hero": {
+    "eyebrow": "Ingénieure frontend",
+    "title": "Je conçois des systèmes qui restent rapides à mesure que les produits évoluent.",
+    "intro": "Je suis Damola, une ingénieure orientée produit qui crée des expériences web fiables dans la fintech, les paiements, les plateformes grand public et les produits d’IA.",
+    "primaryCta": "Découvrir mes projets",
+    "secondaryCta": "Commencer une conversation",
+    "proof": {
+      "experienceTitle": "Plus de 5 ans",
+      "experienceText": "À créer des produits web en production",
+      "frontendTitle": "Frontend avant tout",
+      "frontendText": "Architecture, UX et performance",
+      "productTitle": "Vision produit",
+      "productText": "De l’ambiguïté à une livraison fiable"
+    }
+  },
+  "expertise": {
+    "eyebrow": "Ma méthode",
+    "title": "L’ingénierie frontend ne se limite pas à livrer des écrans.",
+    "intro": "Je relie l’intention produit, la qualité du design, l’architecture frontend et les données opérationnelles pour livrer des logiciels sur lesquels les équipes peuvent continuer à construire.",
+    "capabilities": {
+      "architecture": {
+        "title": "Architecture frontend",
+        "description": "Je conçois des systèmes frontend faciles à maintenir, avec des limites claires, des modèles réutilisables et un chemin solide du prototype à la production.",
+        "detail": "React · Vue · Next.js · Nuxt · TypeScript"
+      },
+      "performance": {
+        "title": "Ingénierie de la performance",
+        "description": "Je traite la vitesse comme une fonctionnalité produit : moins de JavaScript superflu, un meilleur rendu et une conception adaptée aux vrais appareils et réseaux.",
+        "detail": "Core Web Vitals · Observabilité · Accessibilité"
+      },
+      "delivery": {
+        "title": "Livraison produit",
+        "description": "Je transforme des besoins ambigus en livraisons fiables en alignant design, produit, API, analytique et ingénierie autour du parcours utilisateur.",
+        "detail": "Fintech · Paiements · Produits d’IA · Design systems"
+      }
+    }
+  },
+  "work": {
+    "eyebrow": "Projets sélectionnés",
+    "title": "Des produits conçus pour de vraies personnes et une réelle complexité.",
+    "intro": "Une sélection d’expériences en IA, fintech, paiement et productivité façonnées par une ingénierie frontend réfléchie.",
+    "projects": {
+      "quiz": {
+        "eyebrow": "Produit d’IA · Multijoueur en temps réel",
+        "description": "Une plateforme de quiz alimentée par l’IA, jouable en solo ou dans des salons multijoueurs en temps réel, avec manches synchronisées, score de référence, reconnexion, classement en direct et revanche."
+      },
+      "bot": {
+        "eyebrow": "Portfolio conversationnel",
+        "description": "Un assistant de portfolio conversationnel qui utilise OpenAI pour transformer mon parcours professionnel en une expérience interactive et personnelle."
+      },
+      "omni": {
+        "eyebrow": "Fintech · Infrastructure de paiement",
+        "description": "Un produit de paiement flexible qui aide les entreprises à créer des liens de paiement partageables avec des formulaires dynamiques et offre aux clients un parcours de paiement ciblé."
+      },
+      "sendMoney": {
+        "eyebrow": "Fintech · Paiements transfrontaliers",
+        "description": "Une expérience de transfert international couvrant les taux de change en direct, la gestion des bénéficiaires, les parcours de transaction et une intégration API fiable."
+      },
+      "trello": {
+        "eyebrow": "Productivité · Design d’interaction",
+        "description": "Un tableau de tâches responsive avec des interactions fluides de glisser-déposer pour créer, organiser et hiérarchiser le travail."
+      }
+    }
+  },
+  "stack": {
+    "eyebrow": "Technologies",
+    "title": "Une stack pragmatique pour l’ingénierie produit moderne.",
+    "intro": "Les outils changent, pas les principes : de solides fondamentaux web, des systèmes typés, des interfaces accessibles, des flux de données fiables et une bonne visibilité en production."
+  },
+  "about": {
+    "index": "DBT / À PROPOS",
+    "eyebrow": "À propos de moi",
+    "title": "Une réflexion posée pour des problèmes produit complexes.",
+    "paragraphOne": "Je suis une ingénieure frontend qui apprécie l’espace entre produit, design et ingénierie. J’accorde de l’importance aux petits détails d’interaction, mais aussi au système qui les maintient cohérents à grande échelle.",
+    "paragraphTwo": "Mon expérience couvre les produits financiers, les parcours de paiement dynamiques, les applications pilotées par API, les interfaces d’IA et les outils opérationnels qui aident les équipes à comprendre ce qui se passe après la mise en production."
+  },
+  "contact": {
+    "eyebrow": "Travaillons ensemble",
+    "title": "Vous avez un défi frontend qui mérite une attention particulière ?",
+    "intro": "Je suis toujours disponible pour échanger sur des produits ambitieux, des équipes d’ingénierie solides et la prochaine chose utile à construire.",
+    "subject": "Opportunité en ingénierie frontend"
+  },
+  "footer": {
+    "role": "Ingénieure frontend",
+    "backToTop": "Retour en haut"
+  }
+}

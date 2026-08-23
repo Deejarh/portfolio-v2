@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Badmus Damola Taiwo — Frontend-Entwicklerin",
+    "description": "Badmus Damola Taiwo ist Frontend-Entwicklerin und entwickelt schnelle, skalierbare Webprodukte für Fintech, Zahlungsverkehr, Verbraucherplattformen und KI."
+  },
+  "a11y": {
+    "skip": "Zum Inhalt springen",
+    "home": "Deejarh, Startseite",
+    "mainNav": "Hauptnavigation",
+    "portraitAlt": "Porträt von Damola Badmus Taiwo",
+    "professionalSnapshot": "Beruflicher Überblick",
+    "openProject": "{project} öffnen",
+    "exploreProject": "{project} ansehen",
+    "interfacePreview": "Vorschau der Benutzeroberfläche von {project}",
+    "projectTechnologies": "Technologien für {project}",
+    "technologySkills": "Technische Kompetenzen"
+  },
+  "theme": {
+    "light": "hellen",
+    "dark": "dunklen",
+    "switch": "Zum {theme} Modus wechseln"
+  },
+  "language": {
+    "label": "Sprache",
+    "choose": "Sprache auswählen"
+  },
+  "nav": {
+    "work": "Projekte",
+    "expertise": "Expertise",
+    "about": "Über mich",
+    "contact": "Kontakt"
+  },
+  "header": {
+    "cta": "Kontakt"
+  },
+  "hero": {
+    "eyebrow": "Frontend-Entwicklerin",
+    "title": "Ich entwickle Systeme, die auch mit wachsenden Produkten schnell bleiben.",
+    "intro": "Ich bin Damola, eine produktorientierte Entwicklerin für zuverlässige Web-Erlebnisse in Fintech, Zahlungsverkehr, Verbraucherplattformen und KI-Produkten.",
+    "primaryCta": "Ausgewählte Projekte ansehen",
+    "secondaryCta": "Gespräch beginnen",
+    "proof": {
+      "experienceTitle": "Über 5 Jahre",
+      "experienceText": "Erfahrung mit produktiven Webprodukten",
+      "frontendTitle": "Frontend im Fokus",
+      "frontendText": "Architektur, UX und Performance",
+      "productTitle": "Produktorientiert",
+      "productText": "Von Unklarheit zu verlässlicher Umsetzung"
+    }
+  },
+  "expertise": {
+    "eyebrow": "Meine Arbeitsweise",
+    "title": "Frontend-Engineering bedeutet mehr als nur Oberflächen auszuliefern.",
+    "intro": "Ich verbinde Produktvision, Designqualität, Frontend-Architektur und operative Erkenntnisse, um Software zu liefern, auf der Teams langfristig aufbauen können.",
+    "capabilities": {
+      "architecture": {
+        "title": "Frontend-Architektur",
+        "description": "Ich entwerfe wartbare Frontend-Systeme mit klaren Grenzen, wiederverwendbaren Mustern und einem verlässlichen Weg vom Prototyp bis zur Produktion.",
+        "detail": "React · Vue · Next.js · Nuxt · TypeScript"
+      },
+      "performance": {
+        "title": "Performance Engineering",
+        "description": "Ich behandle Geschwindigkeit als Produktmerkmal: weniger unnötiges JavaScript, besseres Rendering und Lösungen für reale Geräte und Netzwerke.",
+        "detail": "Core Web Vitals · Observability · Barrierefreiheit"
+      },
+      "delivery": {
+        "title": "Produktumsetzung",
+        "description": "Ich verwandle unklare Anforderungen in verlässliche Releases, indem ich Design, Produkt, APIs, Analytics und Engineering an der User Journey ausrichte.",
+        "detail": "Fintech · Zahlungen · KI-Produkte · Designsysteme"
+      }
+    }
+  },
+  "work": {
+    "eyebrow": "Ausgewählte Projekte",
+    "title": "Produkte für echte Menschen und echte Komplexität.",
+    "intro": "Eine Auswahl an KI-, Fintech-, Zahlungs- und Produktivitätserlebnissen, gestaltet mit durchdachtem Frontend-Engineering.",
+    "projects": {
+      "quiz": {
+        "eyebrow": "KI-Produkt · Echtzeit-Multiplayer",
+        "description": "Eine KI-gestützte Quizplattform für Einzelspiele und Echtzeit-Multiplayer-Räume mit synchronisierten Runden, verbindlicher Punktewertung, Wiederverbindung, Live-Ranglisten und Revanchen."
+      },
+      "bot": {
+        "eyebrow": "Konversationelles Portfolio",
+        "description": "Ein konversationeller Portfolio-Assistent, der mit OpenAI meinen beruflichen Weg in ein interaktives und persönliches Erlebnis verwandelt."
+      },
+      "omni": {
+        "eyebrow": "Fintech · Zahlungsinfrastruktur",
+        "description": "Ein flexibles Zahlungsprodukt, mit dem Unternehmen teilbare Zahlungslinks mit dynamischen Formularen erstellen können und Kundinnen und Kunden ein fokussiertes Checkout-Erlebnis erhalten."
+      },
+      "sendMoney": {
+        "eyebrow": "Fintech · Grenzüberschreitende Zahlungen",
+        "description": "Ein internationales Überweisungserlebnis mit Live-Wechselkursen, Empfängerverwaltung, Transaktionsabläufen und zuverlässiger API-Integration."
+      },
+      "trello": {
+        "eyebrow": "Produktivität · Interaktionsdesign",
+        "description": "Ein responsives Aufgabenboard mit flüssigen Drag-and-drop-Interaktionen zum Erstellen, Organisieren und Priorisieren von Arbeit."
+      }
+    }
+  },
+  "stack": {
+    "eyebrow": "Technologie",
+    "title": "Ein pragmatischer Stack für modernes Product Engineering.",
+    "intro": "Werkzeuge ändern sich, Prinzipien nicht: starke Browser-Grundlagen, typisierte Systeme, barrierefreie Oberflächen, zuverlässige Datenflüsse und Transparenz in der Produktion."
+  },
+  "about": {
+    "index": "DBT / ÜBER MICH",
+    "eyebrow": "Über mich",
+    "title": "Ruhiges Denken für komplexe Produktprobleme.",
+    "paragraphOne": "Ich bin Frontend-Entwicklerin und arbeite gern an der Schnittstelle von Produkt, Design und Engineering. Mir sind kleine Interaktionsdetails wichtig, ebenso wie das System, das diese Details auch im großen Maßstab konsistent hält.",
+    "paragraphTwo": "Meine Erfahrung umfasst Finanzprodukte, dynamische Zahlungsabläufe, API-basierte Anwendungen, KI-Oberflächen und operative Werkzeuge, mit denen Teams verstehen, was nach einem Release geschieht."
+  },
+  "contact": {
+    "eyebrow": "Lassen Sie uns zusammenarbeiten",
+    "title": "Gibt es eine Frontend-Herausforderung, die besondere Aufmerksamkeit verdient?",
+    "intro": "Ich freue mich auf Gespräche über ambitionierte Produkte, starke Engineering-Teams und die nächste nützliche Lösung, die wir gemeinsam entwickeln können.",
+    "subject": "Möglichkeit im Frontend-Engineering"
+  },
+  "footer": {
+    "role": "Frontend-Entwicklerin",
+    "backToTop": "Nach oben"
+  }
+}

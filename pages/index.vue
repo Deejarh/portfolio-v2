@@ -3,29 +3,59 @@ import DeejarhLogo from "@/assets/icons/DeejarhLogo.vue";
 
 type Theme = "light" | "dark";
 
-const theme = ref<Theme>("dark");
-const themeActionLabel = computed(() => (theme.value === "dark" ? "Light" : "Dark"));
+const { t, locale } = useI18n();
+const i18nHead = useLocaleHead({ seo: true });
 
-useHead({
-  script: [
-    {
-      key: "theme-init",
-      innerHTML: `(() => {
-        try {
-          const savedTheme = localStorage.getItem("portfolio-theme");
-          const theme = savedTheme === "light" || savedTheme === "dark"
-            ? savedTheme
-            : window.matchMedia("(prefers-color-scheme: light)").matches
-              ? "light"
-              : "dark";
-          document.documentElement.dataset.theme = theme;
-          document.documentElement.style.colorScheme = theme;
-        } catch {
-          document.documentElement.dataset.theme = "dark";
-        }
-      })();`,
-    },
-  ],
+const supportedLocales = [
+  { code: "en", label: "English" },
+  { code: "fr", label: "Français" },
+  { code: "es", label: "Español" },
+  { code: "de", label: "Deutsch" },
+] as const;
+
+const theme = ref<Theme>("dark");
+const themeActionLabel = computed(() =>
+  t(theme.value === "dark" ? "theme.light" : "theme.dark"),
+);
+
+useHead(() => {
+  const canonicalUrl = i18nHead.value.link?.find((link) => link.rel === "canonical")?.href;
+
+  return {
+    htmlAttrs: i18nHead.value.htmlAttrs,
+    title: t("meta.title"),
+    link: i18nHead.value.link,
+    meta: [
+      ...(i18nHead.value.meta ?? []),
+      { key: "description", name: "description", content: t("meta.description") },
+      { key: "og-title", property: "og:title", content: t("meta.title") },
+      { key: "og-description", property: "og:description", content: t("meta.description") },
+      { key: "twitter-title", name: "twitter:title", content: t("meta.title") },
+      { key: "twitter-description", name: "twitter:description", content: t("meta.description") },
+      ...(canonicalUrl
+        ? [{ key: "og-url", property: "og:url", content: canonicalUrl }]
+        : []),
+    ],
+    script: [
+      {
+        key: "theme-init",
+        innerHTML: `(() => {
+          try {
+            const savedTheme = localStorage.getItem("portfolio-theme");
+            const theme = savedTheme === "light" || savedTheme === "dark"
+              ? savedTheme
+              : window.matchMedia("(prefers-color-scheme: light)").matches
+                ? "light"
+                : "dark";
+            document.documentElement.dataset.theme = theme;
+            document.documentElement.style.colorScheme = theme;
+          } catch {
+            document.documentElement.dataset.theme = "dark";
+          }
+        })();`,
+      },
+    ],
+  };
 });
 
 const applyTheme = (nextTheme: Theme, persist = true) => {
@@ -55,84 +85,76 @@ onMounted(() => {
   applyTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark", false);
 });
 
-const navLinks = [
-  { label: "Work", href: "#work" },
-  { label: "Expertise", href: "#expertise" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
-];
+const navLinks = computed(() => [
+  { label: t("nav.work"), href: "#work" },
+  { label: t("nav.expertise"), href: "#expertise" },
+  { label: t("nav.about"), href: "#about" },
+  { label: t("nav.contact"), href: "#contact" },
+]);
 
-const capabilities = [
+const capabilities = computed(() => [
   {
     number: "01",
-    title: "Frontend architecture",
-    description:
-      "I design maintainable frontend systems with clear boundaries, reusable patterns, and a strong path from prototype to production.",
-    detail: "React · Vue · Next.js · Nuxt · TypeScript",
+    title: t("expertise.capabilities.architecture.title"),
+    description: t("expertise.capabilities.architecture.description"),
+    detail: t("expertise.capabilities.architecture.detail"),
   },
   {
     number: "02",
-    title: "Performance engineering",
-    description:
-      "I treat speed as a product feature—reducing unnecessary JavaScript, improving rendering, and building for real devices and networks.",
-    detail: "Core Web Vitals · Observability · Accessibility",
+    title: t("expertise.capabilities.performance.title"),
+    description: t("expertise.capabilities.performance.description"),
+    detail: t("expertise.capabilities.performance.detail"),
   },
   {
     number: "03",
-    title: "Product delivery",
-    description:
-      "I turn ambiguous requirements into dependable releases by aligning design, product, APIs, analytics, and engineering around the user journey.",
-    detail: "Fintech · Payments · AI products · Design systems",
+    title: t("expertise.capabilities.delivery.title"),
+    description: t("expertise.capabilities.delivery.description"),
+    detail: t("expertise.capabilities.delivery.detail"),
   },
-];
+]);
 
-const projects = [
+const projects = computed(() => [
   {
     title: "Quiz App",
-    eyebrow: "AI product · Real-time multiplayer",
+    eyebrow: t("work.projects.quiz.eyebrow"),
     imgUrl: "/images/Quizapp.png",
-    description:
-      "An AI-powered quiz platform for solo play and real-time multiplayer rooms, with synchronized rounds, authoritative scoring, reconnect support, live standings, and rematches.",
+    description: t("work.projects.quiz.description"),
     url: "https://quiz-app-two-topaz.vercel.app/",
     tools: ["Next.js", "TypeScript", "OpenAI", "Supabase", "PostgreSQL", "Realtime"],
   },
   {
     title: "Deejarh Bot",
-    eyebrow: "Conversational portfolio",
+    eyebrow: t("work.projects.bot.eyebrow"),
     imgUrl: "/images/Bot.png",
-    description:
-      "A conversational portfolio assistant that uses OpenAI to turn my professional journey into an interactive, personal experience.",
+    description: t("work.projects.bot.description"),
     url: "https://deejarhbot.netlify.app/",
     tools: ["Nuxt", "TypeScript", "Node.js", "OpenAI", "Firebase"],
   },
   {
     title: "Omni",
-    eyebrow: "Fintech · Payment infrastructure",
+    eyebrow: t("work.projects.omni.eyebrow"),
     imgUrl: "/images/Omni.png",
-    description:
-      "A flexible payment product that helps businesses create shareable payment links with dynamic forms and gives customers a focused checkout experience.",
+    description: t("work.projects.omni.description"),
     url: "https://www.torusmara.com/e-commerce",
     tools: ["Vue", "TypeScript", "REST APIs", "Tailwind CSS", "Payment SDKs"],
   },
   {
     title: "Send Money",
-    eyebrow: "Fintech · Cross-border payments",
+    eyebrow: t("work.projects.sendMoney.eyebrow"),
     imgUrl: "/images/SendMoney.png",
-    description:
-      "A cross-border transfer experience covering live exchange rates, beneficiary management, transaction flows, and reliable API integration.",
+    description: t("work.projects.sendMoney.description"),
     url: "https://www.torusmara.com/global-settlement",
     tools: ["Vue", "JavaScript", "Vuex", "REST APIs", "Element UI"],
   },
   {
     title: "Trello Clone",
-    eyebrow: "Productivity · Interaction design",
+    eyebrow: t("work.projects.trello.eyebrow"),
     imgUrl: "/images/Trello.jpeg",
-    description:
-      "A responsive task board with smooth drag-and-drop interactions for creating, organising, and prioritising work.",
+    description: t("work.projects.trello.description"),
     url: "https://deejarh-trello-clone.netlify.app/",
     tools: ["Nuxt", "Vue", "TypeScript", "VueUse", "CSS"],
   },
-];
+]);
 
 const skills = [
   { name: "HTML", logo: "/images/Html.png" },
@@ -152,30 +174,52 @@ const skills = [
 ];
 
 const currentYear = new Date().getFullYear();
+const contactMailto = computed(
+  () => `mailto:KhadijahBadmus024@gmail.com?subject=${encodeURIComponent(t("contact.subject"))}`,
+);
 </script>
 
 <template>
   <div class="site-shell">
-    <a class="skip-link" href="#main-content">Skip to content</a>
+    <a class="skip-link" href="#main-content">{{ t("a11y.skip") }}</a>
 
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#hero" aria-label="Deejarh, home">
+        <a class="brand" href="#hero" :aria-label="t('a11y.home')">
           <DeejarhLogo class="brand-logo" aria-hidden="true" />
         </a>
 
-        <nav class="primary-nav" aria-label="Main navigation">
+        <nav class="primary-nav" :aria-label="t('a11y.mainNav')">
           <a v-for="link in navLinks" :key="link.href" :href="link.href">
             {{ link.label }}
           </a>
         </nav>
 
         <div class="header-actions">
+          <details class="language-menu">
+            <summary :aria-label="t('language.choose')" :title="t('language.choose')">
+              <span class="language-menu-icon" aria-hidden="true">文</span>
+              <span>{{ locale.toUpperCase() }}</span>
+            </summary>
+            <div class="language-options" :aria-label="t('language.label')">
+              <SwitchLocalePathLink
+                v-for="item in supportedLocales"
+                :key="item.code"
+                :locale="item.code"
+                :class="{ active: locale === item.code }"
+                :aria-current="locale === item.code ? 'page' : undefined"
+              >
+                <span>{{ item.label }}</span>
+                <span v-if="locale === item.code" aria-hidden="true">●</span>
+              </SwitchLocalePathLink>
+            </div>
+          </details>
+
           <button
             class="theme-toggle"
             type="button"
-            :aria-label="`Switch to ${themeActionLabel.toLowerCase()} mode`"
-            :title="`Switch to ${themeActionLabel.toLowerCase()} mode`"
+            :aria-label="t('theme.switch', { theme: themeActionLabel })"
+            :title="t('theme.switch', { theme: themeActionLabel })"
             @click="toggleTheme"
           >
             <span class="theme-toggle-icon" aria-hidden="true">
@@ -186,9 +230,9 @@ const currentYear = new Date().getFullYear();
 
           <a
             class="header-cta"
-            href="mailto:KhadijahBadmus024@gmail.com?subject=Frontend%20engineering%20opportunity"
+            :href="contactMailto"
           >
-            Let’s talk
+            {{ t("header.cta") }}
             <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -200,22 +244,19 @@ const currentYear = new Date().getFullYear();
         <div class="hero-glow" aria-hidden="true"></div>
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow"><span></span> Frontend engineer</p>
-            <h1>I build systems that stay fast as products scale.</h1>
-            <p class="hero-intro">
-              I’m Damola, a product-minded engineer creating dependable web
-              experiences across fintech, payments, consumer platforms, and AI products.
-            </p>
+            <p class="eyebrow"><span></span> {{ t("hero.eyebrow") }}</p>
+            <h1>{{ t("hero.title") }}</h1>
+            <p class="hero-intro">{{ t("hero.intro") }}</p>
 
             <div class="hero-actions">
               <a class="button button-primary" href="#work">
-                Explore selected work <span aria-hidden="true">↓</span>
+                {{ t("hero.primaryCta") }} <span aria-hidden="true">↓</span>
               </a>
               <a
                 class="button button-secondary"
                 href="https://deejarhbot.netlify.app/"
               >
-                Start a conversation <span aria-hidden="true">↗</span>
+                {{ t("hero.secondaryCta") }} <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -224,7 +265,7 @@ const currentYear = new Date().getFullYear();
             <div class="hero-portrait-frame">
               <nuxt-img
                 src="/images/Deejarh.png"
-                alt="Portrait of Damola Badmus Taiwo"
+                :alt="t('a11y.portraitAlt')"
                 width="443"
                 height="548"
                 format="webp"
@@ -236,18 +277,18 @@ const currentYear = new Date().getFullYear();
             </div>
           </figure>
 
-          <dl class="hero-proof" aria-label="Professional snapshot">
+          <dl class="hero-proof" :aria-label="t('a11y.professionalSnapshot')">
             <div>
-              <dt>5+ years</dt>
-              <dd>Building production web products</dd>
+              <dt>{{ t("hero.proof.experienceTitle") }}</dt>
+              <dd>{{ t("hero.proof.experienceText") }}</dd>
             </div>
             <div>
-              <dt>Frontend first</dt>
-              <dd>Architecture, UX, and performance</dd>
+              <dt>{{ t("hero.proof.frontendTitle") }}</dt>
+              <dd>{{ t("hero.proof.frontendText") }}</dd>
             </div>
             <div>
-              <dt>Product minded</dt>
-              <dd>From ambiguity to dependable delivery</dd>
+              <dt>{{ t("hero.proof.productTitle") }}</dt>
+              <dd>{{ t("hero.proof.productText") }}</dd>
             </div>
           </dl>
         </div>
@@ -257,13 +298,10 @@ const currentYear = new Date().getFullYear();
         <div class="container">
           <div class="section-heading">
             <div>
-              <p class="eyebrow"><span></span> How I work</p>
-              <h2>Frontend engineering is more than shipping screens.</h2>
+              <p class="eyebrow"><span></span> {{ t("expertise.eyebrow") }}</p>
+              <h2>{{ t("expertise.title") }}</h2>
             </div>
-            <p>
-              I connect product intent, design quality, frontend architecture,
-              and operational insight to deliver software that teams can keep building on.
-            </p>
+            <p>{{ t("expertise.intro") }}</p>
           </div>
 
           <div class="capability-grid">
@@ -281,13 +319,10 @@ const currentYear = new Date().getFullYear();
         <div class="container">
           <div class="section-heading work-heading">
             <div>
-              <p class="eyebrow"><span></span> Selected work</p>
-              <h2>Products built for real people and real complexity.</h2>
+              <p class="eyebrow"><span></span> {{ t("work.eyebrow") }}</p>
+              <h2>{{ t("work.title") }}</h2>
             </div>
-            <p>
-              A selection of AI, fintech, payment, and productivity experiences
-              shaped through thoughtful frontend engineering.
-            </p>
+            <p>{{ t("work.intro") }}</p>
           </div>
 
           <div class="project-grid">
@@ -302,11 +337,11 @@ const currentYear = new Date().getFullYear();
                 :href="project.url"
                 target="_blank"
                 rel="noopener noreferrer"
-                :aria-label="`Open ${project.title}`"
+                :aria-label="t('a11y.openProject', { project: project.title })"
               >
                 <nuxt-img
                   :src="project.imgUrl"
-                  :alt="`${project.title} interface preview`"
+                  :alt="t('a11y.interfacePreview', { project: project.title })"
                   format="webp"
                   quality="82"
                   loading="lazy"
@@ -322,13 +357,16 @@ const currentYear = new Date().getFullYear();
                     :href="project.url"
                     target="_blank"
                     rel="noopener noreferrer"
-                    :aria-label="`Explore ${project.title}`"
+                    :aria-label="t('a11y.exploreProject', { project: project.title })"
                   >
                     ↗
                   </a>
                 </div>
                 <p class="project-description">{{ project.description }}</p>
-                <ul class="project-tools" :aria-label="`${project.title} technologies`">
+                <ul
+                  class="project-tools"
+                  :aria-label="t('a11y.projectTechnologies', { project: project.title })"
+                >
                   <li v-for="tool in project.tools" :key="tool">{{ tool }}</li>
                 </ul>
               </div>
@@ -340,15 +378,12 @@ const currentYear = new Date().getFullYear();
       <section id="stack" class="section stack-section deferred-section">
         <div class="container stack-layout">
           <div class="stack-copy">
-            <p class="eyebrow"><span></span> Technology</p>
-            <h2>A practical stack for modern product engineering.</h2>
-            <p>
-              Tools change. The principles do not: strong browser fundamentals,
-              typed systems, accessible interfaces, reliable data flow, and visibility in production.
-            </p>
+            <p class="eyebrow"><span></span> {{ t("stack.eyebrow") }}</p>
+            <h2>{{ t("stack.title") }}</h2>
+            <p>{{ t("stack.intro") }}</p>
           </div>
 
-          <ul class="skill-grid" aria-label="Technology skills">
+          <ul class="skill-grid" :aria-label="t('a11y.technologySkills')">
             <li v-for="skill in skills" :key="skill.name" class="skill-item">
               <img
                 v-if="skill.logo"
@@ -368,37 +403,26 @@ const currentYear = new Date().getFullYear();
 
       <section id="about" class="section about-section deferred-section">
         <div class="container about-panel">
-          <p class="about-index" aria-hidden="true">DBT / ABOUT</p>
+          <p class="about-index" aria-hidden="true">{{ t("about.index") }}</p>
           <div>
-            <p class="eyebrow"><span></span> About me</p>
-            <h2>Calm thinking for complicated product problems.</h2>
+            <p class="eyebrow"><span></span> {{ t("about.eyebrow") }}</p>
+            <h2>{{ t("about.title") }}</h2>
           </div>
           <div class="about-copy">
-            <p>
-              I’m a frontend engineer who enjoys the space between product,
-              design, and engineering. I care about the small interaction details,
-              but I’m equally interested in the system that keeps those details consistent at scale.
-            </p>
-            <p>
-              My experience spans financial products, dynamic payment flows,
-              API-led applications, AI interfaces, and the operational tools that
-              help teams understand what happens after release.
-            </p>
+            <p>{{ t("about.paragraphOne") }}</p>
+            <p>{{ t("about.paragraphTwo") }}</p>
           </div>
         </div>
       </section>
 
       <section id="contact" class="section contact-section deferred-section">
         <div class="container contact-panel">
-          <p class="eyebrow"><span></span> Let’s work together</p>
-          <h2>Have a frontend challenge that deserves thoughtful attention?</h2>
-          <p>
-            I’m always open to a thoughtful conversation about ambitious products,
-            strong engineering teams, and the next useful thing to build.
-          </p>
+          <p class="eyebrow"><span></span> {{ t("contact.eyebrow") }}</p>
+          <h2>{{ t("contact.title") }}</h2>
+          <p>{{ t("contact.intro") }}</p>
           <a
             class="contact-email"
-            href="mailto:KhadijahBadmus024@gmail.com?subject=Frontend%20engineering%20opportunity"
+            :href="contactMailto"
           >
             KhadijahBadmus024@gmail.com <span aria-hidden="true">↗</span>
           </a>
@@ -419,8 +443,8 @@ const currentYear = new Date().getFullYear();
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>© {{ currentYear }} Damola Badmus Taiwo</p>
-        <p>Frontend engineer</p>
-        <a href="#hero">Back to top ↑</a>
+        <p>{{ t("footer.role") }}</p>
+        <a href="#hero">{{ t("footer.backToTop") }} ↑</a>
       </div>
     </footer>
   </div>
