@@ -190,6 +190,16 @@ test("all localized SEO text keeps the preferred name order", () => {
   }
 });
 
+test("every localized page uses the official quiz brand and domain", async () => {
+  for (const { code } of locales) {
+    const html = await readFile(pagePathFor(code), "utf8");
+
+    assert.ok(html.includes("A shop for quiz"));
+    assert.ok(html.includes('href="https://ashopforquiz.com"'));
+    assert.doesNotMatch(html, /Quiz App|quiz-app-two-topaz\.vercel\.app/i);
+  }
+});
+
 test("the sitemap contains every localized URL and hreflang alternate", async () => {
   const sitemap = await readFile(
     fileURLToPath(new URL("../public/sitemap.xml", import.meta.url)),

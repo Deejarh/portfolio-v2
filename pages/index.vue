@@ -155,11 +155,11 @@ const capabilities = computed(() => [
 
 const projects = computed(() => [
   {
-    title: "Quiz App",
+    title: "A shop for quiz",
     eyebrow: t("work.projects.quiz.eyebrow"),
     imgUrl: "/images/Quizapp.png",
     description: t("work.projects.quiz.description"),
-    url: "https://quiz-app-two-topaz.vercel.app/",
+    url: "https://ashopforquiz.com",
     tools: ["Next.js", "TypeScript", "OpenAI", "Supabase", "PostgreSQL", "Realtime"],
   },
   {
