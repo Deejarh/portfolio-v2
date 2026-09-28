@@ -38,7 +38,7 @@
     "title": "Ich entwickle Systeme, die auch mit wachsenden Produkten schnell bleiben.",
     "intro": "Ich bin Damola, eine produktorientierte Entwicklerin für zuverlässige Web-Erlebnisse in Fintech, Zahlungsverkehr, Verbraucherplattformen und KI-Produkten.",
     "primaryCta": "Ausgewählte Projekte ansehen",
-    "secondaryCta": "Gespräch beginnen",
+    "secondaryCta": "Meinen Portfolio-Assistenten fragen",
     "proof": {
       "experienceTitle": "Über 5 Jahre",
       "experienceText": "Erfahrung mit produktiven Webprodukten",
@@ -56,7 +56,7 @@
       "architecture": {
         "title": "Frontend-Architektur",
         "description": "Ich entwerfe wartbare Frontend-Systeme mit klaren Grenzen, wiederverwendbaren Mustern und einem verlässlichen Weg vom Prototyp bis zur Produktion.",
-        "detail": "React · Vue · Next.js · Nuxt · TypeScript"
+        "detail": "React · Vue · Next.js · Nuxt · TypeScript · Eingebettete WebViews · Monorepos · Microfrontends · Mandantenfähige Anwendungen"
       },
       "performance": {
         "title": "Performance Engineering",
@@ -66,7 +66,7 @@
       "delivery": {
         "title": "Produktumsetzung",
         "description": "Ich verwandle unklare Anforderungen in verlässliche Releases, indem ich Design, Produkt, APIs, Analytics und Engineering an der User Journey ausrichte.",
-        "detail": "Fintech · Zahlungen · KI-Produkte · Designsysteme"
+        "detail": "Retail Media · Fintech · Zahlungen · KI-Produkte · Designsysteme"
       }
     }
   },

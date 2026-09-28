@@ -38,7 +38,7 @@
     "title": "Je conçois des systèmes qui restent rapides à mesure que les produits évoluent.",
     "intro": "Je suis Damola, une ingénieure orientée produit qui crée des expériences web fiables dans la fintech, les paiements, les plateformes grand public et les produits d’IA.",
     "primaryCta": "Découvrir mes projets",
-    "secondaryCta": "Commencer une conversation",
+    "secondaryCta": "Interroger mon assistant de portfolio",
     "proof": {
       "experienceTitle": "Plus de 5 ans",
       "experienceText": "À créer des produits web en production",
@@ -56,7 +56,7 @@
       "architecture": {
         "title": "Architecture frontend",
         "description": "Je conçois des systèmes frontend faciles à maintenir, avec des limites claires, des modèles réutilisables et un chemin solide du prototype à la production.",
-        "detail": "React · Vue · Next.js · Nuxt · TypeScript"
+        "detail": "React · Vue · Next.js · Nuxt · TypeScript · WebViews intégrées · Monorepos · Microfrontends · Applications multi-tenant"
       },
       "performance": {
         "title": "Ingénierie de la performance",
@@ -66,7 +66,7 @@
       "delivery": {
         "title": "Livraison produit",
         "description": "Je transforme des besoins ambigus en livraisons fiables en alignant design, produit, API, analytique et ingénierie autour du parcours utilisateur.",
-        "detail": "Fintech · Paiements · Produits d’IA · Design systems"
+        "detail": "Retail media · Fintech · Paiements · Produits d’IA · Design systems"
       }
     }
   },

@@ -38,7 +38,7 @@
     "title": "I build systems that stay fast as products scale.",
     "intro": "I’m Damola, a product-minded engineer creating dependable web experiences across fintech, payments, consumer platforms, and AI products.",
     "primaryCta": "Explore selected work",
-    "secondaryCta": "Start a conversation",
+    "secondaryCta": "Ask my portfolio assistant",
     "proof": {
       "experienceTitle": "5+ years",
       "experienceText": "Building production web products",
@@ -56,7 +56,7 @@
       "architecture": {
         "title": "Frontend architecture",
         "description": "I design maintainable frontend systems with clear boundaries, reusable patterns, and a strong path from prototype to production.",
-        "detail": "React · Vue · Next.js · Nuxt · TypeScript"
+        "detail": "React · Vue · Next.js · Nuxt · TypeScript · Embedded WebViews · Monorepos · Microfrontends · Multi-tenant applications"
       },
       "performance": {
         "title": "Performance engineering",
@@ -66,7 +66,7 @@
       "delivery": {
         "title": "Product delivery",
         "description": "I turn ambiguous requirements into dependable releases by aligning design, product, APIs, analytics, and engineering around the user journey.",
-        "detail": "Fintech · Payments · AI products · Design systems"
+        "detail": "Retail media · Fintech · Payments · AI products · Design systems"
       }
     }
   },
